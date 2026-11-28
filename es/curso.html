@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="agentes-harness-v5" name="curso"/>
-<title>Terminal y Harness — por qué el terminal le gana al chat · INEMA.CLUB PRO</title>
+<title>Terminal y Harness — por qué el terminal le gana al chat · ARCKHé AI.CLUB PRO</title>
 <meta content="Curso rápido para ejecutivos y profesionales independientes: las cuatro capas de un sistema de IA (chat web, editor, terminal, harness), por qué la terminal es la mejor, cómo el harness hace que el agente trabaje a tu manera y dónde está todo en las carpetas (.claude, AGENTS.md, wiki, OKF)." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -20,8 +20,8 @@
   - Resultado prático esperado: (1) explicar as quatro camadas de um sistema de IA e o teto de cada uma; (2) reconhecer por que o terminal com agente é a camada que executa; (3) entender as 7 peças do harness; (4) escrever a primeira versão das instruções fixas do próprio agente; (5) decidir, tarefa a tarefa, qual camada usar.
   - Tempo por sessão: 15–21 minutos ("algo rápido").
 
-  JARGÃO — decisão de categoria (CONTEUDO-40MAIS.md §domínio×plataforma):
-  - DOMÍNIO (é o assunto do curso; define inline na 1ª aparição + .gterm, depois usa): terminal, agente, harness, skill, hook, MCP, instruções fixas (CLAUDE.md), editor de código.
+  JARGãO — decisão de categoria (CONTEUDO-40MAIS.md §domínio×plataforma):
+  - DOMíNIO (é o assunto do curso; define inline na 1ª aparição + .gterm, depois usa): terminal, agente, harness, skill, hook, MCP, instruções fixas (CLAUDE.md), editor de código.
   - PLATAFORMA (nunca presumido; analogia ou palavra comum): instalar→ativar/abrir · diretório→pasta · deploy→publicar · servidor, API, Git, commit, repositório, script, JSON, CLI, pipeline, plugin, encoding → eliminados do texto voltado ao aluno.
   - ".termdemo" mostra comandos reais (registro literal); toda aparição vem precedida de rampa de acesso.
 
@@ -69,10 +69,10 @@
   .herofig .stw{stroke:var(--warm);stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
   .herofig .fl{fill:var(--panel2);stroke:var(--line2);stroke-width:1.2}
 </style>
-<link href="https://inematds.github.io/agentes-harness/curso.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/agentes-harness/en/curso.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/agentes-harness/es/curso.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../curso.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/curso.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./curso.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/agentes-harness/curso.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/agentes-harness/en/curso.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/agentes-harness/es/curso.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../curso.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/curso.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./curso.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <div class="bar"><div class="bar-inner">
-<span class="brand"><a class="mark" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a><a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a><a class="course" href="landing.html">Terminal y Harness</a></span>
+<span class="brand"><a class="mark" href="https://linnoff88-dev.github.io" rel="noopener" target="_blank">ARCKHé AI.CLUB</a><a class="pro" href="https://arckhe.pro" rel="noopener" target="_blank">PRO</a><a class="course" href="landing.html">Terminal y Harness</a></span>
 <a class="back" href="#trilha" style="display:none">← ruta</a>
 <button class="pill" id="pill" style="display:none">0 leídos</button>
 <button id="revbtn">revisar <span id="revn">0</span></button>
@@ -130,7 +130,7 @@
 </a>
 </div>
 </div></section>
-<footer><div class="wrap">Terminal y Harness · INEMA.CLUB PRO</div></footer>
+<footer><div class="wrap">Terminal y Harness · ARCKHé AI.CLUB PRO</div></footer>
 </section>
 <!-- =====================================================================
      AULA 1 — FUNDAMENTO
@@ -264,7 +264,7 @@
 </div>
 </div>
 <nav class="lnav"><a href="#trilha">← ruta</a><a href="#aula-2">lección 2 →</a></nav>
-<footer>Clase 1 · INEMA.CLUB PRO</footer>
+<footer>Clase 1 · ARCKHé AI.CLUB PRO</footer>
 <script id="cards-1" type="application/json">
 [
   {"front":"Rafael tem 14 propostas em arquivos separados e quer uma tabela comparativa. Ele colou 6 no chat e a resposta ignorou a primeira. Qual é a causa, e o que isso diz sobre a camada?","back":"O chat não tem acesso à pasta e perde o começo de conversas longas. A tarefa envolve vários arquivos, que é o teto da camada 1. Não é falta de inteligência, é falta de acesso."},
@@ -339,7 +339,7 @@
 </section>
 <section class="step" data-fig="3" data-kind="fundamento">
 <h2><span class="n">03</span> Capa 4: el harness es el manual y la credencial del agente</h2>
-<p>Un empleado con las llaves de la oficina, sin manual ni límites, es un riesgo. Por eso existe la cuarta capa. El <span class="gterm" data-def="A estrutura que envolve o agente: instruções fixas, ferramentas liberadas, permissões, receitas prontas, gatilhos automáticos, conexões com outros sistemas e memória. É o que faz o agente trabalhar do seu jeito." tabindex="0">harness</span> es todo lo que rodea al agente para que trabaje a tu manera: el manual de «cómo hacemos las cosas aquí», la credencial que indica qué puede abrir por su cuenta y qué debe pedir, las recetas para tareas repetidas, los avisos automáticos, las puertas de acceso al calendario y al correo electrónico.</p>
+<p>Un empleado con las llaves de la oficina, sin manual ni límites, es un riesgo. Por eso existe la cuarta capa. El <span class="gterm" data-def="A estrutura que envolve o agente: instruções fixas, ferramentas liberadas, permissões, receitas prontas, gatilhos automáticos, conexões com outros sistemas e memória. é o que faz o agente trabalhar do seu jeito." tabindex="0">harness</span> es todo lo que rodea al agente para que trabaje a tu manera: el manual de «cómo hacemos las cosas aquí», la credencial que indica qué puede abrir por su cuenta y qué debe pedir, las recetas para tareas repetidas, los avisos automáticos, las puertas de acceso al calendario y al correo electrónico.</p>
 <p>Camila, dentista, no quiere un agente que envíe mensajes a pacientes por su cuenta. En su harness está escrito: "mensajes a pacientes solo con mi aprobación; agenda e inventario, puede modificar". Esto no es programación. Es una hoja de reglas que el agente lee cada vez que empieza a trabajar. La clase 4 explica el harness pieza por pieza.</p>
 <div class="quiz" data-answer="b">
 <p class="qk">Ponte a prueba</p><p class="q">Helena quiere que el agente prepare solo el informe semanal de producción, pero que nunca envíe nada a la dirección sin que ella lo lea. ¿En qué capa vive esta regla?</p>
@@ -452,7 +452,7 @@
 </div>
 </div>
 <nav class="lnav"><a href="#aula-1">← lección 1</a><a href="#aula-3">lección 3 →</a></nav>
-<footer>Clase 2 · INEMA.CLUB PRO</footer>
+<footer>Clase 2 · ARCKHé AI.CLUB PRO</footer>
 <script id="cards-2" type="application/json">
 [
   {"front":"Um colega diz que 'a IA do editor resolve tudo' e quer padronizar o escritório de arquitetura nela. Que pergunta você faz para testar se ele está certo?","back":"'Quantos dos nossos trabalhos são um arquivo de código aberto na tela?' Quase nenhum: propostas, plantas e orçamentos são muitos arquivos. A camada 2 serve a quem programa; o escritório precisa do terminal."},
@@ -582,7 +582,7 @@ Posso mover os arquivos? [s/n]</pre>
 <button class="readbtn" data-read="s3">marcar como leído</button>
 </section>
 <section class="step" data-fig="4" data-kind="ferramenta" data-versao="Claude Code, set/2026">
-<h2><span class="n">04</span> Él revisa lo que hizo y dice qué no pudo hacer</h2>
+<h2><span class="n">04</span> él revisa lo que hizo y dice qué no pudo hacer</h2>
 <p>La parte que distingue al agente del chat está al final: después de hacerlo, revisa el resultado. ¿Contó los archivos movidos? ¿Coincide con el plan? ¿Se abrió el informe? Si algo no cuadra, lo dice, en vez de entregar algo bonito pero incorrecto. Helena lo llama «el empleado que revisa antes de traerlo a mi escritorio».</p>
 <p>En el informe semanal de producción, el agente de Helena avisó: «el turno de la noche del jueves no tiene hoja de cálculo; preparé el informe sin ese turno y marqué el dato faltante en rojo». En el chat, ese vacío habría pasado desapercibido hasta la reunión de dirección.</p>
 <div class="qsteps">
@@ -694,11 +694,11 @@ Posso mover os arquivos? [s/n]</pre>
 </div>
 </div>
 <nav class="lnav"><a href="#aula-2">← lección 2</a><a href="#aula-4">lección 4 →</a></nav>
-<footer>Clase 3 · INEMA.CLUB PRO</footer>
+<footer>Clase 3 · ARCKHé AI.CLUB PRO</footer>
 <script id="cards-3" type="application/json">
 [
   {"front":"Você chamou o agente e ele respondeu que não encontrou nenhuma planilha. As planilhas existem. Qual é a causa mais provável e como você corrige?","back":"Ele foi aberto na pasta errada e só enxerga onde está. Corrija saindo, entrando na pasta certa e chamando de novo. Confira o nome da pasta antes de chamar."},
-  {"front":"O agente mostrou o plano de mover 212 arquivos e perguntou [s/n]. Você percebeu que a regra de separação está errada. O que faz, e o que acontece com os arquivos?","back":"Responde 'n' ou corrige a regra em uma frase antes de dizer sim. Nada muda até a permissão: a pasta fica intacta. É a etapa 3 (permissão) protegendo as etapas 4 e 5."},
+  {"front":"O agente mostrou o plano de mover 212 arquivos e perguntou [s/n]. Você percebeu que a regra de separação está errada. O que faz, e o que acontece com os arquivos?","back":"Responde 'n' ou corrige a regra em uma frase antes de dizer sim. Nada muda até a permissão: a pasta fica intacta. é a etapa 3 (permissão) protegendo as etapas 4 e 5."},
   {"front":"Qual a diferença entre a etapa 'executou' e a etapa 'conferiu' numa sessão de agente?","back":"Executou é fazer o que foi planejado (criar, mover, montar). Conferiu é olhar o resultado contra o plano e avisar o que não bateu ou faltou. O chat só chega, no máximo, ao plano."},
   {"front":"Helena recebeu o relatório com a frase 'o turno de quinta não tinha planilha; marquei a lacuna'. Que etapa produziu essa frase, e por que isso vale mais que um relatório 'completo'?","back":"A etapa de conferir. Vale mais porque uma lacuna declarada é decisão dela; um número inventado para 'fechar' passaria despercebido até a reunião."}
 ]
@@ -820,7 +820,7 @@ Escreva a folha em português, com estas seções: "Quem eu sou", "Como trabalha
 </div>
 <aside class="rail"><div class="railsticky">
 <div class="figstage">
-<div class="fig on" data-cap="&lt;b&gt;Fig. 1&lt;/b&gt; A folha de instruções fixas entra antes de qualquer pedido, em toda sessão. É uma leitura, não uma configuração." data-fig="1">
+<div class="fig on" data-cap="&lt;b&gt;Fig. 1&lt;/b&gt; A folha de instruções fixas entra antes de qualquer pedido, em toda sessão. é uma leitura, não uma configuração." data-fig="1">
 <svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect class="boxon" height="100" rx="6" width="80" x="20" y="30"></rect><path class="lnon" d="M32 50h56M32 66h56M32 82h40M32 98h48M32 114h30"></path><text class="hi" text-anchor="middle" x="60" y="150">instrucciones fijas</text>
 <path class="lnon" d="M104 80h30"></path><path class="lnon" d="M130 76l6 4-6 4"></path>
@@ -872,7 +872,7 @@ Escreva a folha em português, com estas seções: "Quem eu sou", "Como trabalha
 <text class="lbl" text-anchor="middle" x="110" y="188">tomas arriba · equipo abajo</text>
 </svg>
 </div>
-<div class="fig" data-cap="&lt;b&gt;Fig. 5&lt;/b&gt; O ciclo da aula 2 com o harness em volta: cada etapa passa por uma peça. É o mesmo modelo, com o seu contorno." data-fig="5">
+<div class="fig" data-cap="&lt;b&gt;Fig. 5&lt;/b&gt; O ciclo da aula 2 com o harness em volta: cada etapa passa por uma peça. é o mesmo modelo, com o seu contorno." data-fig="5">
 <svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect class="box" height="180" rx="14" stroke-dasharray="5 4" width="200" x="10" y="10"></rect>
 <circle class="ln" cx="110" cy="100" r="54"></circle>
@@ -909,7 +909,7 @@ Escreva a folha em português, com estas seções: "Quem eu sou", "Como trabalha
 </div>
 </div>
 <nav class="lnav"><a href="#aula-3">← lección 3</a><a href="#aula-5">lección 5 →</a></nav>
-<footer>Clase 4 · INEMA.CLUB PRO</footer>
+<footer>Clase 4 · ARCKHé AI.CLUB PRO</footer>
 <script id="cards-4" type="application/json">
 [
   {"front":"Denise percebeu que o agente insistia num tom formal que ela não usa. Em qual peça do harness ela corrige isso, e o que acontece nas sessões seguintes?","back":"Nas instruções fixas: acrescenta a regra de tom na folha. Toda sessão seguinte começa com a regra lida, sem ela repetir."},
@@ -938,7 +938,7 @@ Escreva a folha em português, com estas seções: "Quem eu sou", "Como trabalha
 -->
 </section>
 <!-- =====================================================================
-     AULA 5 — PRÁTICA / INTEGRAÇÃO
+     AULA 5 — PRáTICA / INTEGRAçãO
      ===================================================================== -->
 <section class="view" data-aula="5" data-tempo="15min" id="v-aula-5">
 <header class="hero"><div class="hero-inner">
@@ -1074,7 +1074,7 @@ Escreva a folha em português, com estas seções: "Quem eu sou", "Como trabalha
 </div>
 </div>
 <nav class="lnav"><a href="#aula-4">← clase 4</a><a href="#aula-6">lección 6 →</a></nav>
-<footer>Clase 5 · INEMA.CLUB PRO</footer>
+<footer>Clase 5 · ARCKHé AI.CLUB PRO</footer>
 <script id="cards-5" type="application/json">
 [
   {"front":"Rafael tem: (a) escrever a resposta a uma reclamação de cliente; (b) renomear e organizar 300 fotos de obra por projeto. Onde vai cada uma, e por quê?","back":"(a) chat: um texto, uma resposta. (b) terminal: vários arquivos e uma organização que o agente executa e confere. Se as fotos chegam toda semana, a regra de nomes vai para o harness."},
@@ -1203,7 +1203,7 @@ Desenhe a árvore de pastas em texto, começando em projetos/&lt;nome-do-projeto
 1) a pasta oculta .claude (com CLAUDE.md, settings.json, skills/ e agents/) e um AGENTS.md na raiz com as regras gerais;
 2) uma base de conhecimento no padrão wiki (pastas raw/ e wiki/) com 3 páginas iniciais sugeridas;
 3) um index.md na raiz listando cada pasta com uma frase.
-Explique cada pasta em uma frase, sem jargão. Diga o que eu NÃO devo colocar dentro dessa pasta.</pre></div>
+Explique cada pasta em uma frase, sem jargão. Diga o que eu NãO devo colocar dentro dessa pasta.</pre></div>
 <ol class="psteps">
 <li><label><input data-ptask="1" type="checkbox"/> <span>Pega el texto de arriba en tu chatbot y cambia lo que está entre &lt; &gt; por tu proyecto real.</span></label></li>
 <li><label><input data-ptask="2" type="checkbox"/> <span>Verifica que el árbol tenga los tres bloques: el cajón oculto, el AGENTS.md en la raíz y las carpetas raw y wiki. Si falta uno, pide "agrega el bloque X".</span></label></li>
@@ -1307,13 +1307,13 @@ fechamento-do-mes/    confirmar-agenda/</pre>
 </div>
 </div>
 <nav class="lnav"><a href="#aula-5">← clase 5</a><a href="#trilha">completar la ruta →</a></nav>
-<footer>Clase 6 · INEMA.CLUB PRO</footer>
+<footer>Clase 6 · ARCKHé AI.CLUB PRO</footer>
 <script id="cards-6" type="application/json">
 [
   {"front":"Rafael abriu o agente em 'projetos' (a pasta-mãe) em vez de 'projetos/obra-centro' e pediu a tabela das propostas. O que sai errado e qual é o conserto?","back":"O agente lê propostas de todas as obras e mistura. Conserto: abrir na pasta da obra. O alcance é a pasta em que ele foi aberto."},
   {"front":"Qual a diferença entre o que vai em '.claude' e o que vai em AGENTS.md?","back":"AGENTS.md na raiz: regras gerais, lidas por qualquer agente (Claude Code, Codex, Cursor). '.claude': só o que é específico do Claude Code. Assim não existem duas cópias das regras."},
   {"front":"Chegou a ata de segunda na pasta raw da fábrica de Helena. Quais são as três operações do padrão wiki, e qual delas acontece agora?","back":"Ingerir, perguntar, revisar. Agora é ingerir: o agente atualiza as páginas afetadas (ex.: 'paradas de máquina') a partir da ata, citando a fonte."},
-  {"front":"Uma página de custo no formato OKF diz 'generated.by: agente/v1' e não tem 'verified.by'. Você a usa numa reunião de diretoria? Por quê?","back":"Não sem conferir. O cabeçalho mostra que nenhuma pessoa verificou. Confere, marca 'verified.by: human:<você>' e então usa. É para isso que o campo existe."},
+  {"front":"Uma página de custo no formato OKF diz 'generated.by: agente/v1' e não tem 'verified.by'. Você a usa numa reunião de diretoria? Por quê?","back":"Não sem conferir. O cabeçalho mostra que nenhuma pessoa verificou. Confere, marca 'verified.by: human:<você>' e então usa. é para isso que o campo existe."},
   {"front":"Camila quer que o consultório novo tenha regras diferentes da clínica. Onde essa diferença mora?","back":"Em pastas de projeto separadas, cada uma com a própria gaveta '.claude' (ou AGENTS.md). Regras acompanham a pasta, não o agente."}
 ]
 </script>

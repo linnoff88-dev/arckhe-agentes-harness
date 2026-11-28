@@ -1,4 +1,4 @@
-/* formato-curso v4 — curso em PÁGINA ÚNICA (trilha + aulas, um só estado).
+/* formato-curso v4 — curso em PáGINA ÚNICA (trilha + aulas, um só estado).
    Robusto a preview que isola localStorage por página: aqui é tudo um documento. */
 (function(){
   "use strict";

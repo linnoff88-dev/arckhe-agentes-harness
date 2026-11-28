@@ -300,7 +300,7 @@ html[data-theme="papel"] .subnav a.cur,html[data-theme="sepia"] .subnav a.cur{ba
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.fig{transition:none}.panel{transition:none}}
 
 /* ======================================================================
-   DELTA v5 — SOMENTE ADIÇÕES (spec §13). Nenhuma regra acima foi alterada;
+   DELTA v5 — SOMENTE ADIçÕES (spec §13). Nenhuma regra acima foi alterada;
    tokens intocados. 9 componentes + 3 quadros + seções novas do painel +
    ícones (set fechado ≤10, DV-3) + nota mínima de print (D-08).
    ====================================================================== */

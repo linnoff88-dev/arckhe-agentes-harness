@@ -13,7 +13,7 @@ Tese central (o usuário pediu explicitamente): **o terminal é a melhor camada*
 | 1. Chatbot web (ChatGPT/Claude no navegador) | Consultor no telefone: opina, mas não põe a mão em nada | Zero preparo, ótimo pra pensar, redigir, resumir | Não vê seus arquivos. Você copia e cola tudo. Cada conversa começa do zero. |
 | 2. IA dentro do editor (VS Code, Cursor) | Assistente sentado ao seu lado olhando a mesma tela | Vê o arquivo aberto, sugere no lugar | Só enxerga o que está na tela. Você ainda executa. Feito pra quem programa. |
 | 3. Terminal com agente (Claude Code, Codex CLI) | Funcionário com as chaves do escritório | Lê a pasta inteira, executa, confere o resultado, corrige, repete — sem você copiar nada | Precisa de regras: sem contexto e sem limites vira um estagiário solto |
-| 4. Harness (a estrutura ao redor do agente) | O manual de procedimentos + o crachá com permissões do funcionário | Faz o agente trabalhar do seu jeito, com memória, ferramentas e limites | É configuração: precisa ser escrita uma vez, bem |
+| 4. Harness (a estrutura ao redor do agente) | O manual de procedimentos + o crachá com permissões do funcionário | Faz o agente trabalhar do seu jeito, com memória, ferramentas e limites | é configuração: precisa ser escrita uma vez, bem |
 
 Terminal = "balcão direto com o computador": uma janela de texto onde você escreve o que quer e o computador responde. Sem botões, sem menus. Por isso um agente ali consegue fazer tudo que um humano faria clicando — mais rápido e verificando.
 
